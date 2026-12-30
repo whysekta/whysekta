@@ -1,8 +1,8 @@
 {
- "key": "ca5b3b02",
+ "key": "600a264b",
  "stars": 0,
- "contributions": 4,
- "repos": 1,
+ "contributions": 5,
+ "repos": 2,
  "followers": 0,
  "languages": [],
  "days": [
@@ -97,7 +97,7 @@
     "today": false
    },
    {
-    "c": 3,
+    "c": 4,
     "day": 30,
     "today": true
    },
@@ -112,6 +112,15 @@
  },
  "pins": [],
  "all": [
+  {
+   "name": "yohaku",
+   "url": "https://github.com/whysekta/yohaku",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
   {
    "name": "whysekta",
    "url": "https://github.com/whysekta/whysekta",
